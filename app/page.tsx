@@ -5,7 +5,7 @@ import { ArrowLeft, ArrowRight, Search, ShoppingBag, Heart, Menu, X, Instagram, 
 
 type Product = { id: number; name: string; en: string; price: number; category: string; image: string; tag?: string };
 const products: Product[] = [
-  { id: 1, name: "عباية سُكون", en: "Sukoon Abaya", price: 389, category: "everyday", tag: "الأكثر طلباً", image: "/images/images%20(93).jpeg },
+  { id: 1, name: "عباية سُكون", en: "Sukoon Abaya", price: 389, category: "everyday", tag: "الأكثر طلباً", image: "/images/images%20(93).jpeg" },
   { id: 2, name: "عباية لُجين", en: "Lujain Abaya", price: 459, category: "occasion", tag: "وصل حديثاً", image: "/images/images%20(94).jpeg" },
   { id: 3, name: "عباية رِواء", en: "Riwa Abaya", price: 425, category: "everyday", image: "/images/images%20(95).jpeg" },
   { id: 4, name: "عباية مَها", en: "Maha Abaya", price: 520, category: "occasion", image: "/images/images%20(97).jpeg" },
