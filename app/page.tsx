@@ -5,10 +5,12 @@ import { ArrowLeft, ArrowRight, Search, ShoppingBag, Heart, Menu, X, Instagram, 
 
 type Product = { id: number; name: string; en: string; price: number; category: string; image: string; tag?: string };
 const products: Product[] = [
-  { id: 1, name: "عباية سُكون", en: "Sukoon Abaya", price: 389, category: "everyday", tag: "الأكثر طلباً", image: "https://images.unsplash.com/photo-1585487000160-6ebcf baseball?auto=format&fit=crop&w=900&q=85".replace(" baseball","") },
-  { id: 2, name: "عباية لُجين", en: "Lujain Abaya", price: 459, category: "occasion", tag: "وصل حديثاً", image: "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=900&q=85" },
-  { id: 3, name: "عباية رِواء", en: "Riwa Abaya", price: 425, category: "everyday", image: "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=900&q=85" },
-  { id: 4, name: "عباية مَها", en: "Maha Abaya", price: 520, category: "occasion", image: "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=85" }
+  { id: 1, name: "عباية سُكون", en: "Sukoon Abaya", price: 389, category: "everyday", tag: "الأكثر طلباً", image: "/images/images%20(93).jpeg },
+  { id: 2, name: "عباية لُجين", en: "Lujain Abaya", price: 459, category: "occasion", tag: "وصل حديثاً", image: "/images/images%20(94).jpeg" },
+  { id: 3, name: "عباية رِواء", en: "Riwa Abaya", price: 425, category: "everyday", image: "/images/images%20(95).jpeg" },
+  { id: 4, name: "عباية مَها", en: "Maha Abaya", price: 520, category: "occasion", image: "/images/images%20(97).jpeg" },
+  { id: 5, name: "عباية لَمى", en: "Lama Abaya", price: 475, category: "everyday", image: "/images/images%20(98).jpeg" },
+  { id: 6, name: "عباية تَرف", en: "Taraf Abaya", price: 549, category: "occasion", image: "/images/images%20(99).jpeg" }
 ];
 
 const copy = {
