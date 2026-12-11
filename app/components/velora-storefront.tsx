@@ -5,7 +5,6 @@ import { useMemo, useState } from "react";
 import {
   ArrowDownLeft,
   ArrowLeft,
-  ArrowRight,
   Check,
   Heart,
   Menu,
@@ -318,7 +317,7 @@ export default function VeloraStorefront() {
           <div className="footer-note">
             <span>رسائل من عالم فيلورَا</span>
             <p>تابعي جديد التشكيلات والقطع المختارة.</p>
-            <a href="mailto:hello@velora.example">تواصلي معنا <ArrowLeft size={15} /></a>
+            <span className="footer-contact-note">سيتم إضافة قناة التواصل الرسمية قريباً</span>
           </div>
         </div>
         <div className="footer-bottom"><span>© ٢٠٢٦ VELORA. جميع الحقوق محفوظة.</span><span>صُنع بذوق.</span></div>
